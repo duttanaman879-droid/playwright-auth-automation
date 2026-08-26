@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules/
+
+# Test output and artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Environment files
+.env
+
+# Logs and scratch
+*.log
+inspect_out.txt
