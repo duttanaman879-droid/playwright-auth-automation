@@ -6,7 +6,7 @@ test.describe('Customer Registration Automation Suite', () => {
 
   test.beforeEach(async ({ page }) => {
     regPage = new CustomerRegistrationPage(page);
-    await regPage.navigateToCustomerRegistration();
+    await regPage.gotoDirect();
   });
 
   test('1. Successful Customer Registration Form Submission', async ({ page }) => {

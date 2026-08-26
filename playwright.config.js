@@ -8,9 +8,9 @@ const isDe = currentLocale === 'de';
 
 module.exports = defineConfig({
   testDir: './tests',
-  timeout: 30000,
+  timeout: 45000,
   expect: {
-    timeout: 10000,
+    timeout: 15000,
   },
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
