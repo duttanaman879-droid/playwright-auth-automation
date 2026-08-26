@@ -17,8 +17,8 @@ class CustomerRegistrationPage {
     this.companyNameInput = page.locator('#company_name_input');
     this.emailInput = page.locator('#email_input');
     this.passwordInput = page.locator('#password_input');
-    this.termsCheckbox = page.locator('#terms, #agree, #accept_terms, #comments, input[type="checkbox"]');
-    this.submitButton = page.locator('button', { hasText: /(Neu Registrieren|Register|Sign up|Create account)/i });
+    this.termsCheckbox = page.locator('#comments, input[type="checkbox"]');
+    this.submitButton = page.locator('button[data-testid="create-account-button"]');
 
     // UI Feedback & Success locators (language-independent regex matching)
     this.confirmationText = page.getByText(/(Bitte bestätige deine E-Mail Adresse|Confirm your email address)/i);
